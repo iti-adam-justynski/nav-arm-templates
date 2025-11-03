@@ -793,6 +793,20 @@
                             "priority": 250,
                             "direction": "Inbound"
                         }
+                    },
+                    {
+                        "name": "SQL",
+                        "properties": {
+                            "description": "SQL access",
+                            "protocol": "Tcp",
+                            "sourcePortRange": "*",
+                            "destinationPortRange": "1433",
+                            "sourceAddressPrefix": "*",
+                            "destinationAddressPrefix": "*",
+                            "access": "Allow",
+                            "priority": 260,
+                            "direction": "Inbound"
+                        }
                     }
                 ]
             }
